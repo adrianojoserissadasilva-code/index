@@ -1,0 +1,389 @@
+/* Reset e configurações básicas */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+html {
+    font-size: 16px;
+}
+
+
+body {
+    color: #333;
+    width: 100vw;
+}
+
+
+/* Container principal */
+.conteudo-principal {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+
+/* Header */
+.cabecalho {
+    background: #2c3e50;
+    color: white;
+    padding: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+
+.navegacao {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+
+.navegacao a {
+    color: white;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    transition: background 0.3s;
+}
+
+
+.navegacao a:hover {
+    background: #bd3232;
+}
+
+
+/* Hero Section */
+.hero {
+    background: #db3232;
+    color: white;
+    padding: 4rem 2rem;
+    text-align: center;
+    margin: 2rem 0;
+    border-radius: 8px;
+    font-size: 25px;
+}
+
+
+
+
+/* Seção de Serviços */
+.servicos {
+    display: flex;
+    gap: 2rem;
+    margin: 3rem 0;
+    flex-wrap: wrap;
+    justify-content: center;
+    font-size: 20px;
+}
+
+
+.servico-item {
+    flex: 1;
+    min-width: 250px;
+    max-width: 350px;
+    background: #f8f9fa;
+    padding: 2rem;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+
+/* Conteúdo Principal + Sidebar */
+.conteudo-lateral {
+    display: flex;
+    gap: 2rem;
+    margin: 3rem 0;
+    flex-wrap: wrap;
+}
+
+
+.artigo-principal {
+    flex: 2;
+    min-width: 300px;
+    background: white;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    font-size: 20px;
+}
+
+
+.sidebar {
+    flex: 1;
+    min-width: 250px;
+    background: #ecf0f1;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    font-size: 20px;
+}
+
+
+/* Footer */
+.rodape {
+    background: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 2rem;
+    margin-top: 3rem;
+    font-size: 20px;
+}
+
+
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    |<meta name=""viemport"
+    content=""width=device=width, initial-scale="1.0" />
+    <title>Layout Responsivo Flex</title>
+    <link rel="stylesheet" href="site.css" />
+  </head>
+  <body>
+    <header class="cabecalho">
+      <h1>Site de Futebol</h1>
+      <nav class="navegacao">
+        <a href="#">Home</a>
+        <a href="#">Sobre</a>
+        <a href="#">Serviços</a>
+        <a href="#">Contato</a>
+      </nav>
+    </header>
+
+
+
+
+    <main class="conteudo-principal">
+      <section class="hero">
+        <h2>Bem-vindo ao nosso site</h2>
+        <p>OS PRINCIPAIS PROGRAMAS ESPORTIVOS DA TV BRASILEIRA</p>
+      </section>
+
+
+
+
+      <section class="servicos">
+        <div class="servico-item">
+          <h3>Globo Esporte</h3>
+          <p>É um telejornal esportivo apresentado pela TV Globo.</p>
+        </div>
+        <div class="servico-item">
+          <h3>Arena SBT</h3>
+          <p>É o pós-jogo mais polêmico, raiz e sem filtros da TV aberta.</p>
+        </div>
+        <div class="servico-item">
+            <h3>Jogo Aberto</h3>
+            <p>É um programa esportivo brasileiro exibido pela Rede Bandeirantes, apresentado por Renata Fan.</p>
+          </div>
+        <div class="servico-item">
+            <h4>Os Donos da Bola</h4>
+            <p>É um programa esportivo local exibido pela Rede Bandeirantes, no formato Mesa redonda.</p>
+        </div>
+      </section>
+
+
+
+
+      <div class="conteudo-lateral">
+        <article class="artigo-principal">
+          <h2>Artigo Principal</h2>
+          <p>No Brasil, o futebol vai muito além dos estádios, ele invade os estúdios de televisão e movimenta milhões de torcedores
+todos os dias. Durante e após as partidas, os apresentadores e comentaristas discutem os lances mais polêmicos, analisam o desempenho
+dos times e interagem com o público, que participa por meio das redes sociais. Aqui, iremos divulgar os 4 principais programas
+esportivos da TV brasileira.</p>
+        </article>
+
+
+
+
+        <aside class="sidebar">
+            <h3>Grade de Programação</h3>
+            <ul>
+              <li><strong>Globo Esporte:</strong> 12h45 - Globo</li>
+              <li><strong>Arena SBT:</strong> 23h15 - SBT</li>
+              <li><strong>Jogo Aberto:</strong> 11h - Band</li>
+              <li><strong>Os Donos da Bola:</strong> 13h - Band</li>
+            </ul>
+        </aside>
+      </div>
+    </main>
+
+
+
+
+    <footer class="rodape">
+      <p>&copy; 2025 Meu Site. Todos os direitos reservados.</p>
+    </footer>
+  </body>
+</html>
+
+/* Reset e configurações básicas */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+html {
+    font-size: 16px;
+}
+
+
+body {
+    color: #333;
+    width: 100vw;
+}
+
+
+/* Container principal */
+.conteudo-principal {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+
+/* Header */
+.cabecalho {
+    background: #2c3e50;
+    color: white;
+    padding: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+
+.navegacao {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+
+.navegacao a {
+    color: white;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    transition: background 0.3s;
+}
+
+
+.navegacao a:hover {
+    background: #bd3232;
+}
+
+
+/* Hero Section */
+.hero {
+    background: #db3232;
+    color: white;
+    padding: 4rem 2rem;
+    text-align: center;
+    margin: 2rem 0;
+    border-radius: 8px;
+    font-size: 25px;
+}
+
+
+
+
+/* Seção de Serviços */
+.servicos {
+    display: flex;
+    gap: 2rem;
+    margin: 3rem 0;
+    flex-wrap: wrap;
+    justify-content: center;
+    font-size: 20px;
+}
+
+
+.servico-item {
+    flex: 1;
+    min-width: 250px;
+    max-width: 350px;
+    background: #f8f9fa;
+    padding: 2rem;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+
+/* Conteúdo Principal + Sidebar */
+.conteudo-lateral {
+    display: flex;
+    gap: 2rem;
+    margin: 3rem 0;
+    flex-wrap: wrap;
+}
+
+
+.artigo-principal {
+    flex: 2;
+    min-width: 300px;
+    background: white;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    font-size: 20px;
+}
+
+
+.sidebar {
+    flex: 1;
+    min-width: 250px;
+    background: #ecf0f1;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    font-size: 20px;
+}
+
+
+/* Footer */
+.rodape {
+    background: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 2rem;
+    margin-top: 3rem;
+    font-size: 20px;
+}
+
+/* Reset e configurações básicas */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+html {
+    font-size: 16px;
+}
+
+
+body {
+    color: #333;
+    width: 100vw;
+}
+
+
+/* Sobre */
+.sobre {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
